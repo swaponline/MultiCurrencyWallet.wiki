@@ -4,7 +4,14 @@
 
 ### Просто и по делу
 
-Название должно быть в пространстве проблемы, а не в пространстве решения. Писать не о том, что сделали с кодом – для этого есть вкладка Files changed, – а о том, для чего.
+Название ПР хорошо начинать с модуля, где были изменения. Например,
+
+ - exchange: dropdown switches, when selecting another currency (no BTC-BTC)
+ - orderbook: toggle to show only partial orders
+ - wallet: mobile view show/hide control buttons on tap
+ - history: add column swap start time
+
+Название должно быть в пространстве проблемы, а не в пространстве решения. Писать лучше не о том, что сделали с кодом – для этого есть вкладка Files changed, – а о том, для чего.
 
 Антипримеры:
 
