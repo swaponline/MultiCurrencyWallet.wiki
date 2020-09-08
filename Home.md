@@ -1,1 +1,1 @@
-Welcome to the swap.react wiki!
+See [project docs](https://github.com/swaponline/MultiCurrencyWallet/tree/master/docs)
